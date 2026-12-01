@@ -17,12 +17,12 @@ SHA256sum: 49aea8b9d7cb3c509c478050f922693a9b27fcdea6b3b4caed3273b1599849f6
 Description:  LuCI singbox-ui app
 
 Package: sing-box-extended
-Version: 1.14.3~extended~2.7.3
+Version: 1.14.6~extended~2.7.4
 License: GPL-3.0-or-later
 Vendor: none
 Architecture: aarch64_cortex-a53
 Maintainer: nekohasekai <contact-git@sekai.icu>
-Installed-Size: 55638
+Installed-Size: 56439
 Depends: ca-bundle, kmod-inet-diag, kmod-tun, firewall4, kmod-nft-queue
 Conflicts: sing-box
 Provides: sing-box
@@ -30,26 +30,26 @@ Replaces: sing-box
 Section: net
 Priority: optional
 Homepage: https://sing-box.sagernet.org/
-Filename: sing-box-extended_1.14.3~extended~2.7.3_aarch64_cortex-a53.ipk
-Size: 20259542
-MD5Sum: c4a85e37265408ad6fd03a10708884a5
-SHA256sum: f382fa193b298567a5efc201391785bb7b376af7492f29ba0867add163d3cce4
+Filename: sing-box-extended_1.14.6~extended~2.7.4_aarch64_cortex-a53.ipk
+Size: 20571135
+MD5Sum: a6cce40ba40332528645349013a0deeb
+SHA256sum: 0d4923bc3a85a8e3d3083170c685d39027ac57c22222ba817d9d4a8e1cfe56fe
 Description: The universal proxy platform (extended).
 
 Package: sing-box
-Version: 1.14.6
+Version: 1.14.7
 License: GPL-3.0-or-later
 Vendor: none
 Architecture: aarch64_cortex-a53
 Maintainer: nekohasekai <contact-git@sekai.icu>
-Installed-Size: 47830
+Installed-Size: 47858
 Depends: ca-bundle, kmod-inet-diag, kmod-tun, firewall4, kmod-nft-queue
 Section: net
 Priority: optional
 Homepage: https://sing-box.sagernet.org/
-Filename: sing-box_1.14.6_aarch64_cortex-a53.ipk
-Size: 18175083
-MD5Sum: 50009be9eda3f754632d1b4d4a49da20
-SHA256sum: 454784d1ffae6aa1d561826fe3111b33f1914ee8c40376af6f2a2f2e9f4c0963
+Filename: sing-box_1.14.7_aarch64_cortex-a53.ipk
+Size: 18182717
+MD5Sum: ecbbd52c333546c6c5ba28fe19fd07cc
+SHA256sum: 9fd06e952749c873f85f7ca6cf09a73b31c76bbcd5876b1e5e996b63333575dd
 Description: The universal proxy platform.
 
