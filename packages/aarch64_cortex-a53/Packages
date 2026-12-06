@@ -19,19 +19,19 @@ SHA256sum: 0d4923bc3a85a8e3d3083170c685d39027ac57c22222ba817d9d4a8e1cfe56fe
 Description: The universal proxy platform (extended).
 
 Package: sing-box
-Version: 1.14.7
+Version: 1.14.8
 License: GPL-3.0-or-later
 Vendor: none
 Architecture: aarch64_cortex-a53
 Maintainer: nekohasekai <contact-git@sekai.icu>
-Installed-Size: 47858
+Installed-Size: 47972
 Depends: ca-bundle, kmod-inet-diag, kmod-tun, firewall4, kmod-nft-queue
 Section: net
 Priority: optional
 Homepage: https://sing-box.sagernet.org/
-Filename: sing-box_1.14.7_aarch64_cortex-a53.ipk
-Size: 18182717
-MD5Sum: ecbbd52c333546c6c5ba28fe19fd07cc
-SHA256sum: 9fd06e952749c873f85f7ca6cf09a73b31c76bbcd5876b1e5e996b63333575dd
+Filename: sing-box_1.14.8_aarch64_cortex-a53.ipk
+Size: 18225444
+MD5Sum: f88f013701175d488bcd2dd84ab5b0cd
+SHA256sum: a179f5ba915e750477139af5ccde9e08626e0e468dec19d1f58e4849d9edbfca
 Description: The universal proxy platform.
 
