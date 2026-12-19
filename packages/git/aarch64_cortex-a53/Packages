@@ -17,12 +17,12 @@ SHA256sum: 16716bac64d433b99a4bf2c409da828bbfc19571eebe199b7aab76c68220a11a
 Description:  LuCI singbox-ui app
 
 Package: sing-box-extended
-Version: 1.14.9~extended~2.7.5
+Version: 1.14.10~extended~2.7.6
 License: GPL-3.0-or-later
 Vendor: none
 Architecture: aarch64_cortex-a53
 Maintainer: nekohasekai <contact-git@sekai.icu>
-Installed-Size: 56639
+Installed-Size: 56781
 Depends: ca-bundle, kmod-inet-diag, kmod-tun, firewall4, kmod-nft-queue
 Conflicts: sing-box
 Provides: sing-box
@@ -30,10 +30,10 @@ Replaces: sing-box
 Section: net
 Priority: optional
 Homepage: https://sing-box.sagernet.org/
-Filename: sing-box-extended_1.14.9~extended~2.7.5_aarch64_cortex-a53.ipk
-Size: 20647985
-MD5Sum: 044d3cd7db8ede7df03038801af201ea
-SHA256sum: 1dd73af17459ab5f6e0eeac21127768e94b5f03dc41a861e05710e00563561bc
+Filename: sing-box-extended_1.14.10~extended~2.7.6_aarch64_cortex-a53.ipk
+Size: 20691884
+MD5Sum: 7fb59588ecb6e79be3a485737410b3fa
+SHA256sum: 63fb095a7d20b9c7a73ef32713862bae2c3df34230bd433e6656f07590cf59b6
 Description: The universal proxy platform (extended).
 
 Package: sing-box
